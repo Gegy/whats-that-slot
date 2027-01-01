@@ -14,7 +14,7 @@
   "license": "LGPLv3",
   "environment": "client",
   "entrypoints": {
-    "main": ["dev.gegy.whats_that_slot.WhatsThatSlotInitializer"],
+    "client": ["dev.gegy.whats_that_slot.WhatsThatSlotInitializer"],
     "_rei_client": ["dev.gegy.whats_that_slot.integration.rei.WtsReiClientPlugin"]
   },
   "mixins": [
